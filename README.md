@@ -1,5 +1,11 @@
 # Six Words, One Story
 
+![make.fun](https://make.fun/badge/u-deranalabs-six-words-one-story-f982e410.svg)
+![rank](https://make.fun/badge/u-deranalabs-six-words-one-story-f982e410/backburner036-prog/six-words-one-story-20261124/rank.svg)
+![reward](https://make.fun/badge/u-deranalabs-six-words-one-story-f982e410/backburner036-prog/six-words-one-story-20261124/reward.svg)
+
+Entry for [Six Words, One Story on make.fun](https://make.fun/bounty/u-deranalabs-six-words-one-story-f982e410).
+
 A program that writes one complete story in exactly six words to `/output/entry.txt`.
 
 The story: "His apology arrived after her funeral."
